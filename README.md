@@ -58,12 +58,3 @@
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
 ---
-
-## Projects
-
-| Project | Stack |
-| --- | --- |
-| **ABAS — KasetFair Business Planning Platform**<br>AI-powered web platform for KasetFair 2026 vendors, with n8n workflows running alongside FastAPI as the backend: calculates ingredient costs, estimates revenue and expenses, and generates 7P marketing reports. | Next.js 16, FastAPI, PostgreSQL, OpenAI, n8n, Apify, Docker |
-| **AI City Simulation — Multi-agent LLM City**<br>50 LLM-driven citizen agents react to mayor policies in real time, with an LLM gateway that rotates API keys and manages quota, and a rule-based fallback. 240+ tests. | Next.js 16, FastAPI, socket.io, PostgreSQL, Groq, Docker |
-| **kuberLaunch — Internal Developer Platform**<br>Generates a Dockerfile, Helm chart, GitHub Actions CI, ArgoCD GitOps, Grafana monitoring and Vault secrets from a single form. | Go, Helm, ArgoCD, GitHub Actions, Grafana, Vault |
-| **archGuard — Engineering Policy Linter**<br>"ESLint for engineering policies": a Go CLI that enforces naming conventions, required files, OpenAPI specs and secret detection, with pre-commit hooks and SARIF output for GitHub code scanning. | Go, CLI, SARIF, GitHub Code Scanning |
